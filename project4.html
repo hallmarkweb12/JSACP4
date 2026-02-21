@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script>
+        //Addition Using Arguments
+       function add(){
+        let sum=0;
+        for(let i=0;i<arguments.length;i++){
+            sum+=arguments[i];
+        }
+        return sum;
+       }
+       document.getElementById("demo").innerHTML=add(3,10,29,48,17)
+
+       //Printing trigonometric Degrees
+       let Deg1=Math.sin(95)
+       document.write("The sin of 95 is " + Deg1 + "<br>")
+       
+       let Deg2=Math.tan(60);
+       document.write("The tan of 60 is " + Deg2 + "<br>")
+
+       let Deg3= Math.cos(89.3)
+       document.write("The cos of 89.3 is " + Deg3 + "<br>")
+    </script>
+</body>
+</html>
